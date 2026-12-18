@@ -147,7 +147,7 @@ where indicated. The method overview is a schematic.
 ~~~bibtex
 @inproceedings{zhao2027recovering,
   title     = {Recovering Weighted Tangent Geometry from a Single-Scale Score Field},
-  author    = {Zhao, Ziqi and Xu, Run and Chen, Yu and Shi, Chuanzheng and Ni, Qingjian},
+  author    = {Ziqi Zhao and Run Xu and Yu Chen and Chuanzheng Shi and Qingjian Ni},
   booktitle = {International Conference on Learning Representations},
   year      = {2027}
 }

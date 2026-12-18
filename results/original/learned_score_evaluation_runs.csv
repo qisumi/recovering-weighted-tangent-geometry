@@ -1,0 +1,3 @@
+mode,generation_device,trained_model_count,optimizer_updates,wall_clock_seconds,peak_cuda_reserved_bytes
+full,cuda,120,280000,930.6892702000041,25165824
+pilot,cpu,16,3200,12.037040299997898,

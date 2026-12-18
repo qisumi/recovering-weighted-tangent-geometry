@@ -1,0 +1,6 @@
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.14.0
+matplotlib==3.10.8
+torch==2.8.0
+reportlab==4.5.1

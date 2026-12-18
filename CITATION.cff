@@ -1,0 +1,43 @@
+cff-version: 1.2.0
+message: "Please cite the ICLR paper when using these experiments."
+title: "Recovering Weighted Tangent Geometry from a Single-Scale Score Field"
+type: software
+license: MIT
+authors:
+  - family-names: Zhao
+    given-names: Ziqi
+    email: ziqizhao@seu.edu.cn
+    affiliation: "School of Computer Science and Engineering, Southeast University"
+  - family-names: Xu
+    given-names: Run
+    email: leibudao@gmail.com
+    affiliation: "School of Computer Science and Engineering, Southeast University"
+  - family-names: Chen
+    given-names: Yu
+    email: chenyu02@seu.edu.cn
+    affiliation: "School of Computer Science and Engineering, Southeast University"
+  - family-names: Shi
+    given-names: Chuanzheng
+    email: shichuanzheng@seu.edu.cn
+    affiliation: "School of Computer Science and Engineering, Southeast University"
+  - family-names: Ni
+    given-names: Qingjian
+    email: nqj@seu.edu.cn
+    affiliation: "School of Computer Science and Engineering, Southeast University"
+preferred-citation:
+  type: conference-paper
+  title: "Recovering Weighted Tangent Geometry from a Single-Scale Score Field"
+  conference:
+    name: International Conference on Learning Representations
+  year: 2027
+  authors:
+    - family-names: Zhao
+      given-names: Ziqi
+    - family-names: Xu
+      given-names: Run
+    - family-names: Chen
+      given-names: Yu
+    - family-names: Shi
+      given-names: Chuanzheng
+    - family-names: Ni
+      given-names: Qingjian

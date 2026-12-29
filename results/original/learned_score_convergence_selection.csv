@@ -1,0 +1,12 @@
+geometry,architecture,selected_updates,validation_score_rms_mean,seeds,main_selected
+balanced_clustered_four,large_residual,50000,0.11994464453581867,10,False
+balanced_clustered_four,plain,50000,0.0692991809667063,10,True
+balanced_clustered_four,residual,50000,0.071365609703413602,10,False
+regular_y,large_residual,20000,0.1162879090272031,10,False
+regular_y,plain,50000,0.077166023084599092,10,True
+regular_y,residual,50000,0.091239054165990652,10,False
+weak_four,plain,50000,0.084490547932296406,10,True
+weak_four,residual,50000,0.095483609776566988,10,False
+weak_y,large_residual,20000,0.13117485477004767,10,False
+weak_y,plain,50000,0.09525690135676361,10,True
+weak_y,residual,50000,0.104840778759314,10,False
